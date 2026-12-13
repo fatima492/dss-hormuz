@@ -1,0 +1,16 @@
+Update note, 12 December 2026 (registration of 9 December 2026, https://osf.io/u49qp)
+
+Change to the input data, made before any outcome data were compiled or inspected.
+
+At registration the financing core, the intersection of high oil-import dependence (e1) and low reserve cover (e5), was computed from older numeric anchors and read Pakistan, Ethiopia and Zambia.
+
+After registration we replaced those two anchors with public series that were available before the 31 March 2026 cut-off:
+- e1: net oil-import share of consumption, 2024, from the Energy Institute Statistical Review of World Energy 2025 (via Our World in Data);
+- e5: total reserves in months of imports, 2024, from World Bank WDI indicator FI.RES.TOTL.MO.
+The thresholds are unchanged (e1 above 0.66; e5 below 3 months). With these anchors the financing core is Ethiopia, Pakistan, Sri Lanka and Vietnam. The scarring score used in regression 4 is recomputed from the same anchors.
+
+Nothing else has changed: the sample, the two outcomes, the four regressions, the permutation p-values, the decision rule and the stated limitation are as registered.
+
+When the H2-2026 outcomes are available we will report every registered regression twice, once with the core and scarring scores as registered and once with the revised anchors, and say which is which.
+
+No H2-2026 outcome data had been collected or inspected when this change was made or when this note was written. Code and data: https://github.com/fatima492/dss-hormuz

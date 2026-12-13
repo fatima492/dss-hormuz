@@ -1,0 +1,5 @@
+schedule,priority_core,ahp_top5
+baseline (t2 all on),Ethiopia;Pakistan;Sri Lanka;Vietnam,PAK;LKA;ETH;TUN;JOR
+remittance off at t2,Ethiopia;Pakistan;Sri Lanka;Vietnam,PAK;ETH;LKA;TUN;ZMB
+food/gas off at t2,Ethiopia;Pakistan;Sri Lanka;Vietnam,PAK;LKA;ETH;ZMB;TUN
+"only e1,e5 active",Ethiopia;Pakistan;Sri Lanka;Vietnam,PAK;LKA;ETH;VNM;BGD

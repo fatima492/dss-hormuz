@@ -1,0 +1,46 @@
+==== Windows reproducibility run: Thu 12/10/2026 14:01:32.62 ==== 
+Folder: C:\Users\Mindcob\Desktop\2nd Submission\SEPS Submission\Final\Reproducibility 
+Python launcher: py 
+Python 3.15.2
+Requirements file: requirements.txt 
+--- installing packages (first run downloads them; a few minutes) 
+--- installed versions 
+Python 3.15.2 Windows-10-10.0.19045-SP0
+numpy 2.5.3 pandas 3.0.6 scipy 1.18.1 matplotlib 3.11.2
+--- run_all.py 
+Verifying embedded inputs against data/sources ...
+  [ok] RESERVES = World Bank 2024 (2 dp)
+  [ok] OIL_DEP = max(0, 1 - prod/cons), recomputed (2 dp)
+  [ok] EVI = CDP 2024 review (1 dp)
+  [ok] INFORM and ND-GAIN = external_indices.csv
+  [ok] DISTRESS = distress_status_2026-03-31.csv
+  [ok] IMF quotas = imf_quotas_sdr_millions.csv
+  [ok] e1, e5, e2 cells follow the mechanical grading rules
+  [ok] Graded t2 matrix = data/graded_t2.csv
+  [ok] Graded t3 matrix = data/graded_t3.csv
+
+All checks passed.
+DSS-Hormuz reproducibility pipeline (18-country sample)
+--------------------------------------------------------
+AHP: lambda_max=7.0203  CI=0.0034  CR=0.0026
+Spearman rho  dashboard vs static=0.84  vs TOPSIS=0.96
+Scarring rho-sensitivity: median Spearman vs baseline = 0.973 (5th pct 0.876)
+Priority core: ['Ethiopia', 'Pakistan', 'Sri Lanka', 'Vietnam']
+Oil filter removes (reserve-thin, oil-resilient): ['Bolivia', 'Ghana']
+Bootstrap exact-core recurrence = 0.07
+Back-test: core precision = 0.75, recall = 0.43; routed elsewhere = ['Bolivia', 'Ghana', 'Tunisia', 'Zambia']
+External benchmarking Spearman rho: {'INFORM': -0.138, 'EVI': 0.039, 'NDGAIN': 0.06}
+Sample composition: leave-k-out min survival = 1.00; add-in pairs preserving core = 28/28
+e7 informativeness: 1 high flag(s) = ['Jordan']; Spearman with/without e7 = 0.98
+e6 transfer sensitivity: transfer group mean Jaccard vs base = 0.55; financing core changed in 0.00 of draws (should be 0.00)
+Realised-outcome validation: pending (no real-data file supplied)
+Costing: financing-core combined rapid access ~ US$5.4 bn (100% of quota); RST (capped) ~ US$4.41 bn
+--------------------------------------------------------
+Figures -> figures/  (16 PNGs)
+Results -> results/
+Done.
+$ C:\Users\Mindcob\Desktop\2nd Submission\SEPS Submission\Final\Reproducibility\.venv\Scripts\python.exe verify_data.py
+$ C:\Users\Mindcob\Desktop\2nd Submission\SEPS Submission\Final\Reproducibility\.venv\Scripts\python.exe dss_hormuz.py
+results/summary.json matches expected/summary.json
+run_all exit code: 0 
+==== finished: Thu 12/10/2026 14:08:40.73 ==== 

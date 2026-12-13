@@ -1,0 +1,19 @@
+country,status,basis,source_keys,source_urls
+Pakistan,deep,"EFF active (third review, staff-level agreement 28 Mar 2026); no international bond issued since 2022 until the 17 Apr 2026 Eurobond",dsPAKsla;dsPAKbond,https://www.dawn.com/news/1986184;https://www.dawn.com/news/1992643
+Egypt,mild,EFF and RSF active; fifth and sixth EFF reviews completed 26 Feb 2026,dsEGY,https://www.imf.org/en/news/articles/2026/02/26/pr-26064-egypt-imf-completes-5th-and-6th-revs-under-ext-arrange-under-eff-and-1st-rev-under-rsa
+Sri Lanka,deep,2022 external default; 48-month EFF (approved Mar 2023) active,dsLKA,https://www.imf.org/en/news/articles/2026/03/19/pr26082-sri-lanka-imf-statement
+Bangladesh,mild,ECF/EFF and RSF arrangements active,dsBGD,https://www.imf.org/en/news/articles/2026/06/03/pr26182-bangladesh-authorities-request-for-a-new-imf-supported-program
+Nepal,mild,ECF active (extended to 11 May 2026),dsNPL,https://www.imf.org/en/news/articles/2025/12/08/pr-25413-nepal-imf-approves-extension-of-the-ecf-arrangement
+Jordan,mild,EFF and RSF active; fourth EFF review completed 12 Dec 2025,dsJOR,https://www.imf.org/en/news/articles/2025/12/12/pr-25423-jordan-imf-completes-the-4th-rev-under-eff-and-1st-rev-under-rsf-arrang
+Ethiopia,deep,Eurobond default since Dec 2023; ECF active (fourth review 16 Jan 2026),dsETH;dsETHdefault,https://www.imf.org/en/news/articles/2026/01/16/pr-26009-ethiopia-imf-completes-4th-rev-under-ecf-arrangement;https://www.zawya.com/en/economy/africa/ethiopia-secures-261mln-from-imf-on-back-of-forex-fiscal-reforms-go7vu9qf
+Zambia,deep,2020 default and restructuring; ECF concluded 27 Jan 2026,dsZMB;dsZMBdefault,https://www.imf.org/en/news/articles/2026/01/27/pr-26024-zambia-imf-executive-board-completes-sixth-review-under-the-extended-credit-facility;https://mobile.ghanaweb.com/GhanaHomePage/africa/Zambia-drops-plan-to-extend-IMF-loan-programme-2016465
+India,none,No IMF arrangement; no default; market access,,
+Morocco,mild,Precautionary FCL; mid-term review concluded 20 Mar 2026,dsMAR,https://www.imf.org/en/publications/cr/issues/2026/03/30/morocco-2026-article-iv-consultation-and-review-under-the-flexible-credit-line-arrangement-575083
+Philippines,none,No IMF arrangement; no default; market access,,
+Kenya,mild,Previous programme ended 2025; new programme formally requested and under negotiation,dsKEN,https://www.the-star.co.ke/business/2026-03-06-kenya-imf-new-facility-talks-to-continue-in-april-spring-meetings
+Tunisia,deep,No IMF programme; external market access closed,dsTUN,https://www.coface.com/news-economy-and-insights/business-risk-dashboard/country-risk-files/tunisia
+Ghana,deep,2022 external default; ECF active (fifth review 17 Dec 2025),dsGHA,https://www.imf.org/en/news/articles/2025/12/17/pr-25429-ghana-imf-completes-the-fifth-review-under-the-ecf-arrangement
+Nigeria,none,No IMF arrangement (2026 Article IV only); no default,dsNGA,http://www.imf.org/external/pubs/cat/longres.aspx?sk=576681
+Angola,none,No IMF programme (post-financing assessment only); Eurobond issued Mar 2026,dsAGOpfa;dsAGObond,https://www.imf.org/en/news/articles/2026/09/09/pr26286-angola-imf-staff-completes-post-financing-assessment-mission;https://aman-alliance.org/Home/ContentDetail/101624
+Bolivia,deep,No IMF programme at cut-off; reserves depleted and no path back to international bond markets (EFF approved only on 2 Oct 2026),dsBOL;dsBOLeff,https://findevlab.org/wp-content/uploads/2026/04/FDL_Policy-Note-34_A-New-Day-for-Bolivia_The-Anatomy-of-a-Crisis-and-the-Options-Ahead.pdf;https://www.imf.org/en/news/articles/2026/10/02/pr26317-bolivia-imf-approves-36-month-eff-arrangement
+Vietnam,none,No IMF arrangement; no default,,

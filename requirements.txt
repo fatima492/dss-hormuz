@@ -1,0 +1,8 @@
+# Versions used for the reported results (tested on Linux, Python 3.13, and on
+# Windows; these releases install on Python 3.12-3.15). On Python 3.10 or 3.11 use
+# requirements-py310-311.txt instead.
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.18.1
+matplotlib==3.11.2
+openpyxl>=3.1   # only for re-extracting EVI from the CDP workbook

@@ -1,0 +1,19 @@
+country,baseline_rank,median_rank,p05,p95
+Ghana,1,1,1,1
+Bolivia,2,2,2,3
+Egypt,3,3,2,8
+Ethiopia,4,4,3,6
+Pakistan,5,5,4,6
+Sri Lanka,6,6,4,8
+Zambia,7,7,5,8
+Vietnam,8,7,4,10
+Tunisia,9,10,9,11
+Bangladesh,10,11,9,12
+Kenya,11,11,9,13
+Nigeria,12,12,6,16
+Angola,13,13,7,18
+Nepal,14,14,12,15
+Jordan,15,15,14,16
+Morocco,16,15,13,17
+Philippines,17,17,16,18
+India,18,18,15,18

@@ -1,0 +1,6 @@
+tau,priority_set,size
+2.0,Ethiopia,1
+2.5,Ethiopia;Vietnam,2
+3.0,Ethiopia;Pakistan;Sri Lanka;Vietnam,4
+3.5,Bangladesh;Ethiopia;Pakistan;Sri Lanka;Vietnam;Zambia,6
+4.0,Bangladesh;Ethiopia;Kenya;Pakistan;Sri Lanka;Vietnam;Zambia,7

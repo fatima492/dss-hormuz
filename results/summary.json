@@ -1,0 +1,224 @@
+{
+  "seed": 2026,
+  "n_countries": 18,
+  "ahp": {
+    "lambda_max": 7.020290364530219,
+    "CI": 0.0033817274217030993,
+    "CR": 0.0025619147134114386
+  },
+  "spearman": {
+    "dashboard_vs_static": 0.8419758497892891,
+    "dashboard_vs_topsis": 0.9561178352110451
+  },
+  "priority_core": [
+    "Ethiopia",
+    "Pakistan",
+    "Sri Lanka",
+    "Vietnam"
+  ],
+  "Fe5": [
+    "Bolivia",
+    "Ethiopia",
+    "Ghana",
+    "Pakistan",
+    "Sri Lanka",
+    "Vietnam"
+  ],
+  "oil_filter_removes": [
+    "Bolivia",
+    "Ghana"
+  ],
+  "priority_core_exact_recurrence": 0.068,
+  "set_membership_freq": {
+    "Ethiopia": 0.986,
+    "Vietnam": 0.8105,
+    "Pakistan": 0.5885,
+    "Sri Lanka": 0.5775,
+    "Bangladesh": 0.4645,
+    "Zambia": 0.3575,
+    "Kenya": 0.059,
+    "Tunisia": 0.001,
+    "Egypt": 0.0,
+    "Jordan": 0.0,
+    "Morocco": 0.0,
+    "India": 0.0,
+    "Nepal": 0.0,
+    "Philippines": 0.0,
+    "Ghana": 0.0,
+    "Nigeria": 0.0,
+    "Angola": 0.0,
+    "Bolivia": 0.0
+  },
+  "backtest": {
+    "precision": 0.75,
+    "recall": 0.42857142857142855,
+    "deep_distress": [
+      "Bolivia",
+      "Ethiopia",
+      "Ghana",
+      "Pakistan",
+      "Sri Lanka",
+      "Tunisia",
+      "Zambia"
+    ],
+    "core": [
+      "Ethiopia",
+      "Pakistan",
+      "Sri Lanka",
+      "Vietnam"
+    ],
+    "deep_routed_elsewhere": [
+      "Bolivia",
+      "Ghana",
+      "Tunisia",
+      "Zambia"
+    ]
+  },
+  "scarring_rho_sensitivity": {
+    "spearman_median": 0.9731682146542827,
+    "spearman_p05": 0.8761609907120743,
+    "spearman_min": 0.8039215686274509
+  },
+  "external_benchmarking": {
+    "spearman": {
+      "INFORM": -0.138,
+      "EVI": 0.039,
+      "NDGAIN": 0.06
+    },
+    "core": [
+      "Ethiopia",
+      "Pakistan",
+      "Sri Lanka",
+      "Vietnam"
+    ],
+    "disagreements": {
+      "INFORM": {
+        "index_topK": [
+          "Bangladesh",
+          "Ethiopia",
+          "Nigeria",
+          "Pakistan"
+        ],
+        "core_missed_by_index": [
+          "Sri Lanka",
+          "Vietnam"
+        ],
+        "index_top_not_in_core": [
+          "Bangladesh",
+          "Nigeria"
+        ]
+      },
+      "EVI": {
+        "index_topK": [
+          "Angola",
+          "Bolivia",
+          "Ethiopia",
+          "Zambia"
+        ],
+        "core_missed_by_index": [
+          "Pakistan",
+          "Sri Lanka",
+          "Vietnam"
+        ],
+        "index_top_not_in_core": [
+          "Angola",
+          "Bolivia",
+          "Zambia"
+        ]
+      },
+      "NDGAIN": {
+        "index_topK": [
+          "Angola",
+          "Bangladesh",
+          "Ethiopia",
+          "Pakistan"
+        ],
+        "core_missed_by_index": [
+          "Sri Lanka",
+          "Vietnam"
+        ],
+        "index_top_not_in_core": [
+          "Angola",
+          "Bangladesh"
+        ]
+      }
+    }
+  },
+  "sample_composition_sensitivity": {
+    "base_core": [
+      "Ethiopia",
+      "Pakistan",
+      "Sri Lanka",
+      "Vietnam"
+    ],
+    "leave_k_out_min_survival": 1.0,
+    "addin_singles_all_preserve": true,
+    "addin_pairs_preserved": "28/28"
+  },
+  "e7_informativeness": {
+    "e7_high_flags": 1,
+    "e7_elevated_flags": 7,
+    "Fe7": [
+      "Jordan"
+    ],
+    "spearman_rank_with_vs_without_e7": 0.983,
+    "core_uses_e7": false,
+    "core": [
+      "Ethiopia",
+      "Pakistan",
+      "Sri Lanka",
+      "Vietnam"
+    ],
+    "verdict": "informative: raises the sole all-imported-energy flag {Jordan} but is otherwise sparse; it does not enter the financing core"
+  },
+  "e6_transfer_sensitivity": {
+    "transfer_group_base": [
+      "Bangladesh",
+      "Ethiopia",
+      "Pakistan",
+      "Tunisia",
+      "Zambia"
+    ],
+    "financing_core_base": [
+      "Ethiopia",
+      "Pakistan",
+      "Sri Lanka",
+      "Vietnam"
+    ],
+    "transfer_member_survival": {
+      "Bangladesh": 0.76,
+      "Ethiopia": 0.741,
+      "Pakistan": 0.749,
+      "Tunisia": 0.742,
+      "Zambia": 0.746
+    },
+    "transfer_mean_jaccard_vs_base": 0.554,
+    "financing_core_changed_frac": 0.0,
+    "note": "e6-only perturbation: the transfer group churns while the financing core (which does not use e6) is invariant, quantifying the two-tier confidence structure"
+  },
+  "realised_validation": {
+    "status": "PENDING: supply data/realised_h2.csv with real H2-2026 outcomes"
+  },
+  "costing_core": {
+    "core_total_rapid_access_USDbn": 5.4,
+    "core_total_RST_capped_USDbn": 4.41
+  },
+  "figures_written": [
+    "fig_brent.png",
+    "fig_channels.png",
+    "fig_euler.png",
+    "fig_extbench.png",
+    "fig_flowchart.png",
+    "fig_graded.png",
+    "fig_rankboot.png",
+    "fig_reserves.png",
+    "fig_scarring.png",
+    "fig_scarringlevel.png",
+    "fig_scenario.png",
+    "fig_scores.png",
+    "fig_setboot.png",
+    "fig_slope.png",
+    "fig_stages.png",
+    "fig_weights.png"
+  ]
+}

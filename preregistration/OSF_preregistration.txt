@@ -1,0 +1,32 @@
+OSF PRE-REGISTRATION: TEXT TO PASTE
+(Template: "OSF Preregistration" or "Open-Ended Registration". Paste each part into the matching box.)
+
+TITLE
+Realised-outcome test of a chokepoint-shock triage rule: does 2026 blockade-stage class membership anticipate H2-2026 damage in 18 developing economies?
+
+DESCRIPTION / HYPOTHESIS
+A decision-support framework classified 18 developing economies at the blockade stage (t2, cut-off 31 March 2026) of the 2026 Strait-of-Hormuz shock. The weight-free intersection of high oil-import dependence (e1) and critically low reserve cover (e5) identifies a financing core: Pakistan, Ethiopia and Zambia. The classification was frozen before the outcomes below were observed. Hypothesis: economies in the financing core suffer larger realised H2-2026 damage than the other 15 economies.
+
+Sample: Pakistan, Egypt, Sri Lanka, Bangladesh, Nepal, Jordan, Ethiopia, Zambia, India, Morocco, Philippines, Kenya, Tunisia, Ghana, Nigeria, Angola, Bolivia, Vietnam (n = 18).
+
+OUTCOMES
+(i) The fall in reserve cover, in months of imports, between June and December 2026.
+(ii) Cumulative H2-2026 food-and-fuel consumer-price inflation, in percentage points.
+Outcome (ii) is the primary test, because inflation enters neither of the two anchors (e1, e5) that define the financing core, so a core-versus-non-core contrast in inflation cannot be definitional.
+
+ANALYSIS PLAN
+Four OLS regressions with heteroskedasticity-robust (HC1) standard errors:
+1. Reserve loss on core membership.
+2. Reserve loss on core membership, controlling for pre-shock reserve cover.
+3. Inflation on core membership.
+4. Inflation on the continuous scarring score, controlling for pre-shock reserve cover.
+Because n = 18, each focal coefficient is accompanied by a two-sided permutation p-value from B = 10,000 reshuffles of the regressor.
+
+DECISION RULE
+The routing is read as supported if the inflation-on-core coefficient (regression 3) is positive with permutation p < 0.10, and as not supported otherwise, whatever the reserve-loss results show.
+
+KNOWN LIMITATION (stated in advance)
+A positive result would not separate the routing's distinctive content from a shared upstream driver: oil-import exposure raises both core membership and inflation.
+
+DATA AND CODE
+Outcomes will be compiled from IMF International Financial Statistics (reserves) and national statistical offices (CPI) after December 2026 data are released. The estimator is implemented in dss_hormuz.py (https://github.com/fatima492/dss-hormuz) and runs only when data/realised_h2.csv is supplied. No outcome data have been collected or inspected at the time of registration.

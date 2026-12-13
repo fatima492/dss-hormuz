@@ -1,0 +1,19 @@
+country,in_core,distress,oil_in_Fe1,reserves_months
+Pakistan,True,deep,True,2.85
+Egypt,False,mild,False,4.54
+Sri Lanka,True,deep,True,2.87
+Bangladesh,False,mild,True,3.07
+Nepal,False,mild,True,12.97
+Jordan,False,mild,True,7.79
+Ethiopia,True,deep,True,1.78
+Zambia,False,deep,True,3.29
+India,False,none,True,7.52
+Morocco,False,mild,True,5.26
+Philippines,False,none,True,7.34
+Kenya,False,mild,True,3.99
+Tunisia,False,deep,True,4.5
+Ghana,False,deep,False,2.61
+Nigeria,False,none,False,7.21
+Angola,False,none,False,5.51
+Bolivia,False,deep,False,1.81
+Vietnam,True,none,True,2.37

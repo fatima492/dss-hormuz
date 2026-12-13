@@ -1,0 +1,3 @@
+Realised-outcome validation: PENDING.
+Supply real H2-2026 outcomes at data/realised_h2.csv (template: data/realised_h2_template.csv).
+No outcome values are embedded in the script and no result is reported.
